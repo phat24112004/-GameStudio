@@ -1,0 +1,12 @@
+# Unity
+CombatPrototype/[Ll]ibrary/
+CombatPrototype/[Tt]emp/
+CombatPrototype/[Ll]ogs/
+CombatPrototype/UserSettings/
+
+# Visual Studio
+.vs/
+.vscode/
+*.csproj
+*.sln
+*.suo
